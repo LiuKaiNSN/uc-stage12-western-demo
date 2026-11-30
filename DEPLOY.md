@@ -159,6 +159,33 @@ python F:\KeTi\Project\Script_web\deploy\build_stage3_full_assets.py
 
 推送后需 **Git LFS**（新增 Stage3 `.joblib`）。新建 Cloud App → Main file = `streamlit_app_full.py` → Deploy。第四章只写这个新 URL。
 
+**红线：全模型 App（`streamlit_app_full.py` / `uc-assist-system`）定稿后不要为单篇论文去改它的默认行为。**
+
+---
+
+## 第三章 / Stage3 英文论文 — 仅基线 Stage 3
+
+**另建 Cloud App；不要改全模型、Paper 1、Paper 2 的 Main file。**
+
+| 字段 | 值 |
+|------|-----|
+| Main file path | **`streamlit_app_stage3_western.py`** |
+| 建议 App 名 | `uc-stage3-montreal-baseline` |
+| 本地 | `run_stage3_western_local.bat`（端口 **8513**） |
+
+打开即基线 Montreal E1/E2/E3（XGBoost，E3≈0.35），无 Stage 1/2。
+
+推送（仅新入口，无新大模型文件时一般不必 LFS）：
+
+```bash
+cd "/f/KeTi/Project/deploy/uc-stage12-western-demo"
+git add streamlit_app_stage3_western.py run_stage3_western_local.bat README.md DEPLOY.md
+git commit -m "Add dedicated Baseline Stage3 Montreal demo entry (Paper Ch.3)."
+git push
+```
+
+然后 share.streamlit.io → **New app** → Main file = `streamlit_app_stage3_western.py` → Deploy。论文写该新 URL。
+
 ---
 
 ## Paper 2 — Hub（第二篇：Baseline | TCM Integrated）

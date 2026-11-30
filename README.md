@@ -112,6 +112,26 @@ Rebuild Stage 3 assets (maintainers):
 python F:/KeTi/Project/Script_web/deploy/build_stage3_full_assets.py
 ```
 
+**Red line:** Do **not** edit `streamlit_app_full.py` for paper-specific demos; use a dedicated entry below.
+
+## Paper / Chapter 3 — Baseline Stage 3 only (Montreal E1–E3)
+
+**Separate Streamlit Cloud app** — does **not** change the thesis full-system URL (`uc-assist-system`) or Paper 1/2 apps.
+
+| Item | Value |
+|------|--------|
+| Main file | **`streamlit_app_stage3_western.py`** |
+| Suggested Cloud app name | `uc-stage3-montreal-baseline` |
+| Local preview | `run_stage3_western_local.bat` (port **8513**) |
+
+Opens directly on **Baseline Stage 3** (XGBoost, E3 thr ≈ 0.35). No Stage 1/2 selector.
+
+Local:
+
+```bash
+streamlit run streamlit_app_stage3_western.py --server.port 8513
+```
+
 ## Analysis code (journals)
 
 | Paper | Folder | Scope |

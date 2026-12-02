@@ -188,6 +188,29 @@ git push
 
 ---
 
+## 第四篇 — 仅中西医融合 Stage 3（Montreal）
+
+**另建 Cloud App；不要改全模型、Paper 1、Paper 2、基线 Stage 3 的 Main file。**
+
+| 字段 | 值 |
+|------|-----|
+| Main file path | **`streamlit_app_stage3_tcm.py`** |
+| 建议 App 名 | `uc-stage3-montreal-tcm` |
+| 本地 | `run_stage3_tcm_local.bat`（端口 **8514**） |
+
+打开即中西医融合 Montreal E1/E2/E3（CatBoost，E3≈0.29），无 Stage 1/2。
+
+```bash
+cd "/f/KeTi/Project/deploy/uc-stage12-western-demo"
+git add streamlit_app_stage3_tcm.py run_stage3_tcm_local.bat README.md DEPLOY.md
+git commit -m "Add dedicated TCM Integrated Stage3 Montreal demo entry."
+git push
+```
+
+然后 share.streamlit.io → **New app** → Main file = `streamlit_app_stage3_tcm.py` → Deploy。
+
+---
+
 ## Paper 2 — Hub（第二篇：Baseline | TCM Integrated）
 
 **红线：不要改动第一个 Cloud App 的 Main file（保持 `streamlit_app.py`）。**

@@ -132,12 +132,31 @@ Local:
 streamlit run streamlit_app_stage3_western.py --server.port 8513
 ```
 
+## Paper 4 — TCM Integrated Stage 3 only (Montreal E1–E3)
+
+**Separate Streamlit Cloud app** — does **not** change the full-system URL, Paper 1/2 apps, or the Baseline Stage 3 app.
+
+| Item | Value |
+|------|--------|
+| Main file | **`streamlit_app_stage3_tcm.py`** |
+| Suggested Cloud app name | `uc-stage3-montreal-tcm` |
+| Local preview | `run_stage3_tcm_local.bat` (port **8514**) |
+
+Opens directly on **TCM Integrated Stage 3** (CatBoost, E3 thr ≈ 0.29). No Stage 1/2 and no Baseline Stage 3 selector.
+
+Local:
+
+```bash
+streamlit run streamlit_app_stage3_tcm.py --server.port 8514
+```
+
 ## Analysis code (journals)
 
-| Paper | Folder | Scope |
-|-------|--------|--------|
-| Paper 1 | [`Code/`](Code/) | Baseline Model Stage 1–2 training, external validation, DCA, figures |
-| Paper 2 | [`Code_TCM/`](Code_TCM/) | TCM Integrated Model Stage 1–2 + Baseline vs TCM comparison scripts |
+| Paper / chapter | Folder | Scope |
+|-----------------|--------|--------|
+| Paper 1 | [`Code/`](Code/) | Baseline Model Stage 1–2 |
+| Paper 2 | [`Code_TCM/`](Code_TCM/) | TCM Integrated Model Stage 1–2 |
+| Chapter 3 / Stage 3 Baseline | [`Code_Stage3/`](Code_Stage3/) | Baseline Montreal E1–E3 (XGBoost lock) |
 
 Patient-level CSVs are **not** included. See each folder’s README for run directories and environment.
 
